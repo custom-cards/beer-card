@@ -1,5 +1,31 @@
 # Beer card 🍺
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=beer-card&category=plugin)
+
+<!-- ha-marketplace:exclude-start -->
+
+## Installation
+
+Since Home Assistant 2026.11, HACS ships with Home Assistant as the **Marketplace** (Settings > Marketplace). It installs the card and registers the dashboard resource for you.
+
+1. Open **Settings** > **Marketplace** (or HACS on an older version).
+2. Search for **beer-card** and select it.
+3. Select **Download**, then reload your browser.
+
+### Manual
+
+1. Download `beer-card.js` from the latest release.
+2. Copy it to `<config>/www/beer-card.js`.
+3. Add a resource entry in your dashboard settings:
+
+```yaml
+resources:
+  - url: /local/beer-card.js
+    type: module
+```
+
+<!-- ha-marketplace:exclude-end -->
+
 A special card for Toast and his contribution to the community. A card that displays a multiline text in a nicer format.
 
 ![beer-card](https://user-images.githubusercontent.com/7738048/42560625-b7d18226-84ff-11e8-9f0a-59875edd642b.png)
